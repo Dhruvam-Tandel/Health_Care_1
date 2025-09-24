@@ -1,0 +1,23 @@
+{
+  "name": "smart-healthvault",
+  "version": "1.0.0",
+  "description": "A Cloud-Based Health Record and Intelligent Patient Guidance System",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install"
+  },
+  "keywords": ["health", "medical", "cloud", "aws", "react", "nodejs"],
+  "author": "Smart HealthVault Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "workspaces": [
+    "client",
+    "server"
+  ]
+} 
